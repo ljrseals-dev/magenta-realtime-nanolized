@@ -2,20 +2,25 @@
 
 This repository is the **audit and staging workspace** for evaluating a behavior-preserving Nanolize rewrite of [`magenta/magenta-realtime`](https://github.com/magenta/magenta-realtime).
 
-It is not currently a rewritten or runnable copy of Magenta RealTime. The initial deliverable is a source-grounded readiness assessment and an explicit verification plan. No upstream source files, model weights, checkpoints, exported models, or generated audio assets have been copied here.
+It is **not a verified Nanolize rewrite or a supported runnable distribution**. No Nanolize rewrite has been executed, and no MRT2/MRT3 runtime parity result has been established.
 
 ## Current status
 
-- Upstream reviewed: `magenta/magenta-realtime`
-- Upstream reference commit: `adac8156e32696298a608349cbe8e8232fcef6c1` (observed 2026-12-08)
-- Target baseline: empty workspace initial commit
-- Current work: `audit/nanolization-readiness`
-- Nanolize execution: **NOT RUN** — no supported logged-in agent runtime was available in this environment.
-- Runtime tests and parity tests: **NOT RUN** — no upstream checkout, Apple Silicon/MLX environment, model checkpoints, or golden reference assets were provisioned here.
+- Upstream reference: `magenta/magenta-realtime`
+- Pinned upstream commit: `adac8156e32696298a608349cbe8e8232fcef6c1`
+- Workspace purpose: readiness assessment, source staging, provenance tracking, and verification planning
+- Nanolize execution: **NOT RUN**
+- Runtime tests and MRT2/MRT3 parity tests: **NOT RUN**
+- Apple Silicon/MLX and model-checkpoint prerequisites: **NOT VERIFIED**
+
+### Source-provenance note
+
+The current `main` tree contains 38 files whose paths and Git blob hashes exactly match files in the pinned upstream tree. It also contains a 120,873-byte ZIP entry whose contents have not been inspected or validated. These are source-staging artifacts, **not evidence of a Nanolize rewrite or a complete runnable package**. No model weights or checkpoint artifacts were identified in the inspected tree. See [Phase 0 prerequisite verification](docs/PHASE0_PREREQUISITES.md) for the measured inventory and unresolved discrepancy.
 
 ## Read first
 
 - [Nanolization readiness assessment](docs/NANOLIZATION_READINESS.md)
+- [Phase 0 prerequisite verification](docs/PHASE0_PREREQUISITES.md)
 
 ## Non-negotiable preservation gates
 
