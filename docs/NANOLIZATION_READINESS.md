@@ -224,3 +224,20 @@ Reference commit observed: `adac8156e32696298a608349cbe8e8232fcef6c1`
 - Implementation rewrite: **NOT STARTED**.
 
 This report is an initial evidence-based readiness artifact. It is not a certification that the source is defect-free, that Nanolize is compatible with the repository, or that any rewritten code has passed verification.
+
+
+## 10. M1 source inventory update (2026-12-10)
+
+A recursive Git Trees API inventory was completed against the pinned upstream commit `adac8156e32696298a608349cbe8e8232fcef6c1`.
+
+- Upstream tree SHA: `adac8156e32696298a608349cbe8e8232fcef6c1`.
+- Tree response: untruncated.
+- Tracked entries: 547 total (478 file blobs, 69 directories).
+- Total tracked blob size: 19,137,786 bytes.
+- Full path, byte-size, Git blob SHA-1, and mode manifest: `docs/UPSTREAM_SOURCE_INVENTORY.md`.
+- Largest asset family includes checked-in `.m4a` demo/preset audio; model weights/checkpoints were not included in this inventory.
+- Top-level concentration: `examples/` 366 files; `magenta_rt/` 32; `docs/` 21; `core/` 18; `scripts/` 12; `tests/` 9.
+
+**M1 status: PARTIAL.** The recursive upstream tree and per-file Git object identifiers are recorded. A local clone was attempted but could not complete because this environment failed DNS resolution for `github.com`. Therefore no working-tree cleanliness, submodule/LFS state, SHA-256 file manifest, dependency resolution, or runtime baseline is claimed. Git blob SHA-1 identifiers are object identifiers, not SHA-256 attestations.
+
+The next source-baseline action must run in a network-enabled Git environment: clean clone, checkout the exact pinned commit, verify clean status and submodules/LFS, then produce SHA-256 hashes and provision the original upstream parity fixtures without regenerating them from a modified implementation.
